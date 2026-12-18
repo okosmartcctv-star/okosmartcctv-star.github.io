@@ -3,121 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Монтаж видеонаблюдения, СКУД и видеодомофонов в Санкт-Петербурге и ЛО</title>
-<meta name="description" content="Проектирование и монтаж видеонаблюдения, видеодомофонов, СКУД и въезда по номерам авто. Санкт-Петербург и Ленинградская область.">
+<title>Монтаж видеонаблюдения, видеодомофонов и СКУД в СПб и ЛО — OKO SMART</title>
+<meta name="description" content="Монтаж видеонаблюдения, видеодомофонов, СКУД, допуск транспорта по номерам, проектирование систем безопасности. Санкт-Петербург и Ленинградская область.">
 <style>
-:root{--dark:#0f1f3d;--blue:#1f6feb;--accent:#ff9f1c;--light:#f3f6fb}
+:root{--main:#0b5ed7;--main-d:#094db0;--dark:#101828;--bg:#f4f6fa;--text:#1f2937;--muted:#6b7280}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:#1c2330;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.container{max-width:1100px;margin:0 auto;padding:0 20px}
-header{background:var(--dark);color:#fff;position:sticky;top:0;z-index:10}
-header .container{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;flex-wrap:wrap;gap:10px}
-.logo{font-weight:bold;font-size:1.3rem}.logo span{color:var(--accent)}
-nav a{margin-right:18px;font-size:.95rem}nav a:hover{color:var(--accent)}
-.phone{background:var(--accent);color:#000;padding:10px 18px;border-radius:6px;font-weight:bold}
-.hero{background:linear-gradient(rgba(15,31,61,.82),rgba(15,31,61,.82)),url('img/hero.jpg') center/cover,#1b3a6b;color:#fff;padding:100px 0;text-align:center}
-.hero h1{font-size:2.4rem;max-width:800px;margin:0 auto 16px}
-.hero p{font-size:1.15rem;margin-bottom:28px;opacity:.9}
-.btn{display:inline-block;background:var(--accent);color:#000;padding:14px 32px;border-radius:6px;font-weight:bold;border:0;cursor:pointer;font-size:1rem}
-.btn:hover{filter:brightness(1.08)}
-section{padding:64px 0}
-h2{text-align:center;font-size:1.9rem;margin-bottom:12px}
-.sub{text-align:center;color:#5b6577;margin-bottom:40px}
-.gray{background:var(--light)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.08)}
-.card .photo{height:200px;background:linear-gradient(135deg,#1f6feb,#0f1f3d)}
-.card .photo img{width:100%;height:100%;object-fit:cover;display:block}
-.card .body{padding:22px}
-.card h3{color:var(--dark);margin-bottom:8px}
-.card ul{margin:10px 0 0 18px;font-size:.95rem;color:#44506a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s}
-.step{background:#fff;padding:24px;border-radius:10px;box-shadow:0 3px 14px rgba(0,0,0,.06);counter-increment:s}
-.step::before{content:counter(s);display:inline-block;width:36px;height:36px;line-height:36px;text-align:center;background:var(--blue);color:#fff;border-radius:50%;font-weight:bold;margin-bottom:10px}
-.advantages{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
-.adv strong{display:block;font-size:2rem;color:var(--blue)}
-form{max-width:520px;margin:0 auto;display:grid;gap:14px}
-input,textarea{padding:14px;border:1px solid #cfd6e4;border-radius:6px;font-size:1rem;font-family:inherit}
-.contacts{background:var(--dark);color:#fff;text-align:center}
-.contacts a{color:var(--accent);font-size:1.4rem;font-weight:bold}
-.contacts p{margin:10px 0}
-footer{background:#08142a;color:#8a95ad;text-align:center;padding:18px;font-size:.85rem}
-@media(max-width:640px){.hero h1{font-size:1.7rem}nav{display:none}}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.55}
+a{text-decoration:none;color:inherit}
+.container{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--main);color:#fff;padding:14px 28px;border-radius:8px;border:0;font-size:16px;cursor:pointer;transition:.2s;text-align:center}
+.btn:hover{background:var(--main-d)}
+.btn.light{background:#fff;color:var(--main)}
+.btn.light:hover{background:#e8f0ff}
+
+header{background:var(--dark);color:#fff;position:sticky;top:0;z-index:50}
+.head{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.logo{font-size:24px;font-weight:700}.logo span{color:#4da3ff}
+nav{display:flex;gap:22px}
+nav a{font-size:15px;opacity:.85}nav a:hover{opacity:1}
+.head-right{display:flex;align-items:center;gap:16px}
+.phone{font-weight:700;font-size:18px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+.hero{background:linear-gradient(135deg,#101828 0%,#0b3a7a 100%);color:#fff;padding:90px 0}
+.hero h1{font-size:42px;max-width:780px;margin-bottom:18px;line-height:1.2}
+.hero p{font-size:19px;max-width:660px;margin-bottom:30px;opacity:.9}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero ul{list-style:none;display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;font-size:15px}
+.hero li::before{content:"✓ ";color:#4da3ff;font-weight:700}
+
+section{padding:70px 0}
+.gray{background:var(--bg)}
+h2{font-size:32px;margin-bottom:12px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin-bottom:38px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:26px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.08);display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(0,0,0,.13)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:20px}
+.card p{font-size:15px;color:#4b5563}
+.card ul{list-style:none;font-size:14px;color:#4b5563;flex:1}
+.card li::before{content:"• ";color:var(--main)}
+
+.adv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.adv div{background:#fff;padding:26px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.adv .ic{font-size:34px;margin-bottom:8px}
+.adv h3{font-size:18px;margin-bottom:6px}
+.adv p{font-size:14px;color:var(--muted)}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.step{background:#fff;padding:24px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.step b{display:block;font-size:36px;color:var(--main)}
+
+.cta{background:var(--main);color:#fff;text-align:center}
+.cta h2{color:#fff}
+.cta p{margin-bottom:24px;opacity:.9}
+
+details{background:#fff;border-radius:10px;padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.06);max-width:800px;margin-left:auto;margin-right:auto}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:10px;color:#4b5563;font-size:15px}
+
+form{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+input,textarea{padding:14px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;font-family:inherit;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--main);border-color:transparent}
+.agree{font-size:12px;color:var(--muted);text-align:center}
+#msg{text-align:center;font-weight:700}
+
+.contacts{text-align:center;font-size:20px;line-height:2.2}
+.contacts a:hover{color:var(--main)}
+
+footer{background:var(--dark);color:#9ca3af;text-align:center;padding:26px 0;font-size:14px}
+
+.float-call{position:fixed;right:18px;bottom:18px;background:#16a34a;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:60}
+
+@media(max-width:800px){
+  .burger{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--dark);flex-direction:column;padding:16px 20px;gap:14px}
+  nav.open{display:flex}
+  .phone{font-size:15px}
+  .hero{padding:56px 0}
+  .hero h1{font-size:28px}
+  h2{font-size:26px}
+}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="container">
-    <a class="logo" href="#">OKO<span>SMART</span></a>
-    <nav>
+  <div class="container head">
+    <a class="logo" href="#top">OKO <span>SMART</span></a>
+    <nav id="menu">
       <a href="#services">Услуги</a>
-      <a href="#steps">Как мы работаем</a>
-      <a href="#order">Заявка</a>
+      <a href="#why">Преимущества</a>
+      <a href="#steps">Как работаем</a>
+      <a href="#faq">Вопросы</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <a class="phone" href="tel:+79110715383">+7 911 071-53-83</a>
+    <div class="head-right">
+      <a class="phone" href="tel:+79110715383">+7 911 071-53-83</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
   </div>
 </header>
 
-<div class="hero">
+<div class="hero" id="top">
   <div class="container">
     <h1>Монтаж видеонаблюдения и систем безопасности в Санкт-Петербурге и ЛО</h1>
-    <p>Видеонаблюдение, видеодомофоны, СКУД, въезд по номерам авто, проектирование</p>
-    <a class="btn" href="#order">Получить расчёт</a>
+    <p>Проектируем, устанавливаем и настраиваем видеонаблюдение, видеодомофоны, СКУД и допуск транспорта по номерам.</p>
+    <div class="actions">
+      <a class="btn" href="#order">Получить расчёт</a>
+      <a class="btn light" href="tel:+79110715383">Позвонить</a>
+    </div>
+    <ul>
+      <li>Выезд специалиста</li>
+      <li>Проект и смета</li>
+      <li>Монтаж под ключ</li>
+      <li>Объекты любой сложности</li>
+    </ul>
   </div>
 </div>
 
 <section id="services">
   <div class="container">
     <h2>Наши услуги</h2>
-    <p class="sub">Полный цикл: от проекта до обслуживания</p>
+    <p class="sub">Всё для безопасности вашего объекта — от проекта до запуска</p>
     <div class="grid">
 
       <div class="card">
-        <div class="photo"><img src="img/videonablyudenie.jpg" alt="Монтаж видеонаблюдения"></div>
+        <img src="oko_smart_separated/01_videonablyudenie.png" alt="Монтаж видеонаблюдения" loading="lazy">
         <div class="body">
-          <h3>Монтаж видеооборудования</h3>
-          <p>Установка IP- и аналоговых камер, регистраторов, настройка записи и удалённого доступа.</p>
-          <ul><li>Квартиры, дома, офисы, склады</li><li>Прокладка кабеля, PoE-питание</li><li>Просмотр со смартфона</li></ul>
+          <h3>Видеонаблюдение</h3>
+          <ul>
+            <li>IP и аналоговые системы</li>
+            <li>Квартиры, дома, офисы, склады</li>
+            <li>Удалённый просмотр со смартфона</li>
+          </ul>
+          <a class="btn" href="#order" data-service="Видеонаблюдение">Заказать</a>
         </div>
       </div>
 
       <div class="card">
-        <div class="photo"><img src="img/videodomofon.jpg" alt="Установка видеодомофонов"></div>
+        <img src="oko_smart_separated/02_videodomofony.png" alt="Установка видеодомофонов" loading="lazy">
         <div class="body">
           <h3>Видеодомофоны</h3>
-          <p>Подключение вызывных панелей и мониторов для квартир, частных домов и коттеджей.</p>
-          <ul><li>Подбор оборудования</li><li>Подключение электромагнитных замков</li><li>Замена и модернизация</li></ul>
+          <ul>
+            <li>Установка и замена</li>
+            <li>Вызывные панели и замки</li>
+            <li>Подключение к смартфону</li>
+          </ul>
+          <a class="btn" href="#order" data-service="Видеодомофоны">Заказать</a>
         </div>
       </div>
 
       <div class="card">
-        <div class="photo"><img src="img/skud.jpg" alt="Системы СКУД"></div>
+        <img src="oko_smart_separated/03_sistemy_skud.png" alt="Системы СКУД" loading="lazy">
         <div class="body">
           <h3>Системы СКУД</h3>
-          <p>Контроль и управление доступом: карты, брелоки, биометрия, турникеты и двери.</p>
-          <ul><li>Контроллеры и считыватели</li><li>Учёт рабочего времени</li><li>Интеграция с видеонаблюдением</li></ul>
+          <ul>
+            <li>Карты, брелоки, биометрия</li>
+            <li>Турникеты и электромагнитные замки</li>
+            <li>Учёт рабочего времени</li>
+          </ul>
+          <a class="btn" href="#order" data-service="СКУД">Заказать</a>
         </div>
       </div>
 
       <div class="card">
-        <div class="photo"><img src="img/nomera.jpg" alt="Допуск транспорта по номерам"></div>
+        <img src="oko_smart_separated/04_avtodostup_po_nomeram.png" alt="Допуск транспорта по номерам" loading="lazy">
         <div class="body">
           <h3>Допуск транспорта по номерам</h3>
-          <p>Системы распознавания номеров для шлагбаумов и ворот: въезд и выезд без пультов и карт.</p>
-          <ul><li>Белые списки автомобилей</li><li>Шлагбаумы и ворота</li><li>Журнал проездов</li></ul>
+          <ul>
+            <li>Распознавание госномеров</li>
+            <li>Шлагбаумы и ворота</li>
+            <li>Белые списки и журнал проездов</li>
+          </ul>
+          <a class="btn" href="#order" data-service="Допуск транспорта по номерам">Заказать</a>
         </div>
       </div>
 
       <div class="card">
-        <div class="photo"><img src="img/proektirovanie.jpg" alt="Проектирование систем безопасности"></div>
+        <img src="oko_smart_separated/05_proektirovanie_sistem_bezopasnosti.png" alt="Проектирование систем безопасности" loading="lazy">
         <div class="body">
           <h3>Проектирование систем безопасности</h3>
-          <p>Обследование объекта, проект, смета и спецификация оборудования под ваши задачи.</p>
-          <ul><li>Выезд на объект</li><li>Схемы и расчёт архива</li><li>Сопровождение до сдачи</li></ul>
+          <ul>
+            <li>Проект под ваш объект</li>
+            <li>Спецификация и смета</li>
+            <li>Для новостроек и действующих объектов</li>
+          </ul>
+          <a class="btn" href="#order" data-service="Проектирование">Заказать</a>
         </div>
       </div>
 
@@ -125,40 +201,103 @@ footer{background:#08142a;color:#8a95ad;text-align:center;padding:18px;font-size
   </div>
 </section>
 
-<section id="steps" class="gray">
+<section id="why" class="gray">
+  <div class="container">
+    <h2>Почему выбирают нас</h2>
+    <p class="sub">Работаем аккуратно, по понятной схеме и с учётом задач объекта</p>
+    <div class="adv">
+      <div><div class="ic">📐</div><h3>Проектирование</h3><p>Подбираем оборудование под задачу и бюджет.</p></div>
+      <div><div class="ic">🔧</div><h3>Монтаж под ключ</h3><p>Прокладка кабеля, установка, настройка и запуск.</p></div>
+      <div><div class="ic">📍</div><h3>СПб и Ленобласть</h3><p>Выезжаем на объекты по всему региону.</p></div>
+      <div><div class="ic">🛠️</div><h3>Поддержка</h3><p>Помогаем с обслуживанием и доработкой систем.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
   <div class="container">
     <h2>Как мы работаем</h2>
-    <p class="sub">Прозрачные этапы без сюрпризов</p>
+    <p class="sub">Пять простых шагов от заявки до готовой системы</p>
     <div class="steps">
-      <div class="step"><h3>Заявка</h3><p>Звоните или оставляйте заявку на сайте.</p></div>
-      <div class="step"><h3>Выезд и замер</h3><p>Осматриваем объект и обсуждаем задачи.</p></div>
-      <div class="step"><h3>Проект и смета</h3><p>Согласовываем оборудование и стоимость.</p></div>
-      <div class="step"><h3>Монтаж</h3><p>Устанавливаем и настраиваем систему.</p></div>
-      <div class="step"><h3>Сдача</h3><p>Обучаем работе, оформляем гарантию.</p></div>
+      <div class="step"><b>1</b>Заявка и консультация</div>
+      <div class="step"><b>2</b>Выезд и замеры на объекте</div>
+      <div class="step"><b>3</b>Проект и смета</div>
+      <div class="step"><b>4</b>Монтаж и настройка</div>
+      <div class="step"><b>5</b>Сдача объекта и обучение</div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="cta">
   <div class="container">
-    <div class="advantages">
-      <div class="adv"><strong>СПб и ЛО</strong>выезд по всему региону</div>
-      <div class="adv"><strong>Под ключ</strong>от проекта до обслуживания</div>
-      <div class="adv"><strong>Гарантия</strong>на оборудование и монтаж</div>
-      <div class="adv"><strong>Расчёт</strong>стоимости по вашему объекту</div>
-    </div>
+    <h2>Нужен расчёт стоимости?</h2>
+    <p>Оставьте заявку — свяжемся с вами и обсудим задачу.</p>
+    <a class="btn light" href="#order">Оставить заявку</a>
   </div>
 </section>
 
-<section id="order" class="gray">
+<section id="faq" class="gray">
   <div class="container">
-    <h2>Оставить заявку</h2>
-    <p class="sub">Перезвоним и рассчитаем стоимость</p>
-    <form action="mailto:okosmart.cctv@gmail.com" method="post" enctype="text/plain">
-      <input type="text" name="Имя" placeholder="Ваше имя" required>
-      <input type="tel" name="Телефон" placeholder="Телефон" required>
-      <textarea name="Задача" rows="4" placeholder="Что нужно сделать?"></textarea>
+    <h2>Частые вопросы</h2>
+    <p class="sub">Коротко о главном</p>
+    <details><summary>Работаете ли вы за пределами Петербурга?</summary><p>Да, мы работаем в Санкт-Петербурге и Ленинградской области.</p></details>
+    <details><summary>Можно ли смотреть камеры со смартфона?</summary><p>Да, мы настраиваем удалённый доступ к видеонаблюдению.</p></details>
+    <details><summary>Вы делаете проект и смету?</summary><p>Да, проектируем системы безопасности и готовим смету перед монтажом.</p></details>
+    <details><summary>Как открывать ворота по номеру автомобиля?</summary><p>Устанавливаем камеру с распознаванием номеров и связываем её с шлагбаумом или воротами. Номера из списка допускаются автоматически.</p></details>
+  </div>
+</section>
+
+<section id="order">
+  <div class="container">
+    <h2>Оставьте заявку</h2>
+    <p class="sub">Перезвоним и ответим на ваши вопросы</p>
+    <form id="leadForm" action="https://formspree.io/f/ВАШ_ID" method="POST">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="+7 ___ ___-__-__" required>
+      <input type="text" name="service" id="service" placeholder="Какая услуга нужна">
+      <textarea name="message" rows="4" placeholder="Опишите объект и задачу"></textarea>
       <button class="btn" type="submit">Отправить заявку</button>
+      <p class="agree">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+      <p id="msg"></p>
     </form>
   </div>
 </section>
+
+<section id="contacts" class="gray">
+  <div class="container contacts">
+    <h2>Контакты</h2>
+    📞 <a href="tel:+79110715383">+7 911 071-53-83</a><br>
+    ✉️ <a href="mailto:okosmart.cctv@gmail.com">okosmart.cctv@gmail.com</a><br>
+    📍 Санкт-Петербург и Ленинградская область
+  </div>
+</section>
+
+<footer>© OKO SMART. Видеонаблюдение, видеодомофоны, СКУД, допуск по номерам, проектирование.</footer>
+
+<a class="float-call" href="tel:+79110715383" aria-label="Позвонить">📞</a>
+
+<script>
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.onclick=()=>menu.classList.toggle('open');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+
+document.querySelectorAll('[data-service]').forEach(b=>{
+  b.addEventListener('click',()=>{document.getElementById('service').value=b.dataset.service;});
+});
+
+const form=document.getElementById('leadForm'),msg=document.getElementById('msg');
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  msg.textContent='Отправка...';
+  try{
+    const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+    if(r.ok){msg.style.color='#16a34a';msg.textContent='Спасибо! Заявка отправлена, мы свяжемся с вами.';form.reset();}
+    else throw 0;
+  }catch(err){
+    msg.style.color='#dc2626';
+    msg.textContent='Не удалось отправить. Позвоните: +7 911 071-53-83';
+  }
+});
+</script>
+</body>
+</html>
