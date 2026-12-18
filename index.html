@@ -232,7 +232,21 @@ footer{background:var(--dark);color:#9ca3af;text-align:center;padding:26px 0;fon
   <div class="container">
     <h2>Нужен расчёт стоимости?</h2>
     <p>Оставьте заявку — свяжемся с вами и обсудим задачу.</p>
-    <a class="btn light" href="#order">Оставить заявку</a> https://formspree.io/f/xrpkaygr
+    <a class="btn light" href="#order">Оставить заявку</a> <form
+  action="https://formspree.io/f/xrpkaygr"
+  method="POST"
+>
+  <label>
+    Your email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    Your message:
+    <textarea name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Send</button>
+</form>
   </div>
 </section>
 
